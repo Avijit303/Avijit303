@@ -4,13 +4,13 @@
 
 <br/>
 
-**Founder & Lead AI Developer · Computer Science Graduate · AI & Renewable Energy Enthusiast**
+### Founder & Lead AI Developer · Computer Science Graduate · AI & Renewable Energy
 
-Building practical intelligent systems at the intersection of artificial intelligence, renewable energy, automation, and data.
+Building practical technology at the intersection of **Artificial Intelligence, renewable energy, automation, and data**.
 
 [![GitHub followers](https://img.shields.io/github/followers/Avijit303?label=Followers&style=for-the-badge&logo=github)](https://github.com/Avijit303)
 [![Profile Views](https://komarev.com/ghpvc/?username=Avijit303&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS)](https://github.com/Avijit303)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/avijitsahaapu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avijitsahaapu)
 [![NovaSolar AI](https://img.shields.io/badge/NovaSolar_AI-Explore-D4A72C?style=for-the-badge&logo=solana&logoColor=white)](https://191avi.github.io/Novasolar_ai/)
 
 </div>
@@ -19,38 +19,20 @@ Building practical intelligent systems at the intersection of artificial intelli
 
 ## 👨‍💻 About Me
 
-I am a Computer Science and Engineering graduate interested in applying technology to real-world challenges. My interests span **Artificial Intelligence, Machine Learning, renewable-energy technology, intelligent automation, research, and financial markets**.
+I am a Computer Science and Engineering graduate interested in applying technology to real-world challenges. My professional interests connect **Artificial Intelligence, renewable energy, financial markets, legal operations, and business innovation**.
 
-```python
-avijit = {
-    "name": "Avijit Saha Apu",
-    "education": "BSc in Computer Science & Engineering — AIUB",
-    "roles": [
-        "Founder & Lead AI Developer — NovaSolar AI",
-        "Legal & Trademark Professional",
-        "Independent Forex & Crypto Trader"
-    ],
-    "current_focus": [
-        "AI and Machine Learning",
-        "Solar Energy Intelligence",
-        "Applied Research and Development",
-        "Intelligent Automation"
-    ],
-    "long_term_vision": "Build a global AI-powered solar technology company",
-    "open_to": [
-        "Professional Networking",
-        "Research Collaboration",
-        "Technology Projects",
-        "Startup Discussions"
-    ]
-}
-```
+### A little about me
 
-- 🎓 **Education:** BSc in Computer Science & Engineering, American International University-Bangladesh (AIUB).
-- ☀️ **Entrepreneurship:** Founder and Lead AI Developer of **NovaSolar AI**, an independent research and development initiative.
-- 🤖 **Technical interests:** AI/ML, deep learning, time-series forecasting, data analysis, and IoT.
-- ⚖️ **Professional background:** Legal operations, trademark research, intellectual property, and corporate documentation.
-- 📈 **Financial markets:** Full-time independent Forex and cryptocurrency trading, with an interest in market analysis and risk management.
+| | |
+|---|---|
+| 🎓 **Education** | BSc in Computer Science & Engineering — American International University-Bangladesh (AIUB) |
+| ☀️ **Entrepreneurship** | Founder & Lead AI Developer — **NovaSolar AI** |
+| 🤖 **Technology** | Artificial Intelligence, Machine Learning, deep learning, data analysis, and IoT |
+| ⚖️ **Professional experience** | Legal operations, trademark research, intellectual property, and corporate documentation |
+| 📈 **Financial markets** | Full-time independent Forex and cryptocurrency trader |
+| 🎯 **Long-term vision** | Build a global AI-powered solar technology company |
+
+I enjoy connecting ideas across disciplines, learning continuously, and exploring how technology can solve meaningful problems.
 
 ## ☀️ NovaSolar AI — My Flagship Project
 
@@ -59,17 +41,17 @@ avijit = {
 ### **NOVASOLAR AI**
 *Intelligent Energy. Sustainable Future.*
 
-[![Project Website](https://img.shields.io/badge/🌐_Live_Website-NovaSolar_AI-D4A72C?style=for-the-badge)](https://191avi.github.io/Novasolar_ai/)
-[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/191Avi/Novasolar_ai)
+[![Project Website](https://img.shields.io/badge/🌐_Project_Website-NovaSolar_AI-D4A72C?style=for-the-badge)](https://191avi.github.io/Novasolar_ai/)
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/191Avi/Novasolar_ai)
 
 </div>
 
-NovaSolar AI is an independent R&D initiative with a long-term vision of building a **global AI-powered solar technology company**. The project explores how AI, deep learning, IoT, and data analytics could contribute to smarter and more efficient solar-energy systems.
+NovaSolar AI is an independent research and development initiative with a long-term vision of building a **global AI-powered solar technology company**. It explores how artificial intelligence, deep learning, IoT, and data analytics could contribute to smarter and more efficient solar-energy systems.
 
-| Research area | Direction | Stage |
+| Research area | Direction | Current stage |
 |---|---|---|
-| 🔮 Solar forecasting | Deep-learning approaches to solar-output prediction | R&D |
-| 🛠️ Predictive maintenance | Fault prediction and anomaly analysis | R&D |
+| 🔮 Solar forecasting | Deep-learning approaches to solar-output prediction | Research & Development |
+| 🛠️ Predictive maintenance | Fault prediction and anomaly analysis | Research & Development |
 | 📡 IoT integration | Sensor data collection and system monitoring | Exploring |
 | 📊 Performance dashboard | Solar performance visualization | Planned |
 | ⚡ Intelligent energy management | Data-driven energy optimization | Long-term vision |
@@ -89,40 +71,15 @@ NovaSolar AI is an independent R&D initiative with a long-term vision of buildin
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Avijit303&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" alt="Avijit's GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Avijit303&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Avijit303&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Avijit303&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Avijit303&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph"/>
+<img src="https://streak-stats.demolab.com?user=Avijit303&theme=tokyonight&hide_border=true" alt="Avijit303 GitHub contribution streak"/>
 
 </div>
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Avijit303/Avijit303/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Avijit303/Avijit303/output/github-contribution-grid-snake.svg"/>
-  <img alt="Animated contribution graph snake" src="https://raw.githubusercontent.com/Avijit303/Avijit303/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
-
----
+I have removed the third-party statistics, language, trophy, and activity-graph images that were failing to load. Your full contribution calendar and repository activity are still available directly on the [GitHub profile overview](https://github.com/Avijit303).
 
 ## 🧠 Technology & Areas of Interest
 
@@ -148,7 +105,7 @@ NovaSolar AI is an independent R&D initiative with a long-term vision of buildin
 
 `Renewable Energy` · `Solar Technology` · `IoT` · `Time-Series Forecasting` · `AI Agents` · `Automation` · `Financial Markets` · `Intellectual Property`
 
-> The badges above represent areas and tools I work with or explore; they are not a claim of equal proficiency in every technology.
+> These badges represent technologies and areas I work with or explore; they are not a claim of equal proficiency in every tool.
 
 ## 🔬 Research & Publications
 
@@ -161,21 +118,13 @@ Published in the *Malaysian Journal of Science and Advanced Technology*.
 
 ## 🧭 Current Focus & Roadmap
 
-```text
-NovaSolar AI
-├── Research
-│   ├── Solar-energy forecasting
-│   ├── Deep-learning model exploration
-│   └── Photovoltaic performance analysis
-├── Intelligent Monitoring
-│   ├── IoT data integration
-│   ├── Anomaly detection
-│   └── Predictive-maintenance research
-└── Long-term Vision
-    ├── Prototype development
-    ├── Validation with real-world data
-    └── Scalable AI-powered solar technology
-```
+| Focus area | What I'm exploring |
+|---|---|
+| ☀️ NovaSolar AI | Solar-energy forecasting and intelligent energy technology |
+| 🤖 Applied AI | Machine learning, deep learning, and practical AI applications |
+| 📡 Smart monitoring | IoT integration, anomaly detection, and predictive-maintenance research |
+| 🔬 Research | Data-driven experimentation and model evaluation |
+| 🌍 Long-term vision | Prototype development, real-world validation, and scalable solar technology |
 
 ## 🤝 Let's Connect
 
