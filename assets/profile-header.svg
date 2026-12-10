@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Avijit Saha Apu — AI, Technology and Renewable Energy</title>
+  <desc id="desc">A premium dark navy and teal banner with a golden sun and a solar panel motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1728"/>
+      <stop offset="55%" stop-color="#12394a"/>
+      <stop offset="100%" stop-color="#17616a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe39a"/>
+      <stop offset="100%" stop-color="#d69b35"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#367b91" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#112b43" stop-opacity=".95"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="30" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V30" fill="none" stroke="#9ad9e2" stroke-opacity=".42" stroke-width="1.2"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <circle cx="1015" cy="90" r="55" fill="url(#gold)" opacity=".95" filter="url(#glow)"/>
+  <circle cx="1015" cy="90" r="72" fill="none" stroke="#f8d77e" stroke-opacity=".28" stroke-width="2"/>
+  <g stroke="#f8d77e" stroke-width="4" stroke-linecap="round" opacity=".8">
+    <path d="M1015 0V-18M1015 180V198M925 90H907M1105 90H1123M951 26L938 13M1079 154L1092 167M1079 26L1092 13M951 154L938 167"/>
+  </g>
+  <g transform="translate(820 178) skewX(-16)">
+    <rect x="0" y="0" width="300" height="96" rx="8" fill="url(#panel)" stroke="#8dd2df" stroke-opacity=".7" stroke-width="2"/>
+    <rect x="0" y="0" width="300" height="96" rx="8" fill="url(#grid)"/>
+    <path d="M20 108H280M60 96L42 126M240 96L258 126" stroke="#9ccbd4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M0 258C180 210 285 300 450 260S720 220 850 260" fill="none" stroke="#77c8cb" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M0 280C180 232 285 322 450 282S720 242 850 282" fill="none" stroke="#77c8cb" stroke-opacity=".18" stroke-width="2"/>
+  <g transform="translate(78 70)">
+    <text x="0" y="0" fill="#f7f8fb" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="5" font-weight="700">AI • TECHNOLOGY • INNOVATION</text>
+    <text x="0" y="78" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">AVIJIT SAHA APU</text>
+    <rect x="0" y="101" width="94" height="4" rx="2" fill="url(#gold)"/>
+    <text x="0" y="145" fill="#d7e8ee" font-family="Arial, Helvetica, sans-serif" font-size="23">Founder &amp; Lead AI Developer · NovaSolar AI</text>
+    <text x="0" y="183" fill="#b9d2dc" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.4">BUILDING INTELLIGENT ENERGY FUTURES</text>
+  </g>
+</svg>
