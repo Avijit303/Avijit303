@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490">
+<defs>
+<linearGradient id="sky" x2="1" y2=".5"><stop stop-color="#091321"/><stop offset="1" stop-color="#312338"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffeb99"/><stop offset="1" stop-color="#ff5c47"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" opacity=".24"/></pattern>
+<pattern id="lines" width="1" height="9" patternUnits="userSpaceOnUse"><rect width="1" height="6" fill="#1c1b30"/></pattern>
+</defs>
+<rect width="1200" height="490" rx="24" fill="url(#sky)"/>
+<rect width="1200" height="490" fill="url(#grid)"/>
+<g fill="none" stroke="#ffb38b" opacity=".28"><circle cx="903" cy="223" r="177"/><circle cx="903" cy="223" r="209"/><circle cx="903" cy="223" r="241"/></g>
+<circle cx="903" cy="223" r="143" fill="url(#sun)"/>
+<path d="M760 223a143 143 0 0 0 286 0Z" fill="url(#lines)"/>
+<path d="M0 361 Q310 355 495 334 C665 314 723 149 857 161 S1038 305 1200 323V400H0Z" fill="#0a1526" opacity=".88"/>
+<path d="M0 361 Q310 355 495 334 C665 314 723 149 857 161 S1038 305 1200 323" fill="none" stroke="#77f5df" stroke-width="4"/>
+<circle cx="857" cy="161" r="10" fill="#081928" stroke="#77f5df" stroke-width="5"/>
+<path d="M857 176V372" stroke="#77f5df" stroke-dasharray="3 7"/>
+<g font-family="Consolas,monospace" font-size="20" fill="#77f5df"><text x="55" y="68" letter-spacing="3">@AVIJIT303  /  SOLAR LAB</text>
+<text x="55" y="320" fill="#a8bbcc" font-size="16">SOLAR OUTPUT  /  ILLUSTRATION</text>
+<text x="55" y="385">06:00</text><text x="875" y="385">12:00</text><text x="1085" y="385">18:00</text></g>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#fff5e5"><text x="50" y="172" font-size="79" font-weight="700" letter-spacing="-3">Avijit Saha Apu</text>
+<text x="55" y="226" font-size="29">Founder of NovaSolar AI</text>
+<text x="55" y="264" font-size="24" fill="#b7c8dc">Solar forecasting  /  Python  /  Automation</text>
+<path d="M50 402H1150" stroke="#506173"/>
+<g font-size="24" font-weight="600"><text x="55" y="455"><tspan fill="#ffab77">01   </tspan>NovaSolar AI</text><text x="485" y="455"><tspan fill="#ffab77">02   </tspan>JARVIS</text><text x="855" y="455"><tspan fill="#ffab77">03   </tspan>neuropredict-ai</text></g></g></svg>
