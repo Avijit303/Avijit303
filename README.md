@@ -33,6 +33,16 @@ I design and build practical AI systems that combine forecasting, simulation, an
 | [Hello PC](https://github.com/Avijit303/HelloPC) | Local voice assistant for Windows | [Download](https://github.com/Avijit303/HelloPC/releases/download/v1.0.0-preview.1/HelloPC-Windows.zip) |
 | [CyberShield Windows](https://github.com/Avijit303/CyberShield-Windows) | Local security audit and defensive reporting for Windows | [Package](https://github.com/users/Avijit303/packages/nuget/package/Avijit303.CyberShield.Windows) · [Safety notes](https://github.com/Avijit303/CyberShield-Windows/blob/main/SECURITY.md) |
 
+## NovaSolar AI Live Demo
+
+<p align="center">
+  <a href="https://avijit303.github.io/Novasolar_ai/">
+    <img src="./assets/novasolar-ai-preview.png" alt="NovaSolar AI solar yield forecast dashboard preview" width="100%" />
+  </a>
+  <br />
+  <sub>Dashboard preview with illustrative values; the live demo loads location-based weather estimates.</sub>
+</p>
+
 ## Featured Result
 
 **SolarShift battery experiment**
